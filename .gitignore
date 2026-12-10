@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# data and trained models are large - regenerate with data_pipeline.py / train.py
+raw_dataset/
+data_split/
+saved_models/
+*.keras
+*.h5
+# Kaggle credentials - never commit
+kaggle.json
